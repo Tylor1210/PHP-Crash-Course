@@ -39,4 +39,10 @@ echo "Jobs I have had: " . PHP_EOL;
 foreach ($jobs as $job) {
     echo $job . PHP_EOL; 
 }
+
+echo "Please enter your name: ";
+
+$user_input_name = readline(); 
+
+echo "Hello, " . $user_input_name . "It was great meeting you, cant wait to join the team!";
 ?>
